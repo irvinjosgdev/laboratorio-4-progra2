@@ -55,7 +55,3 @@ sequenceDiagram
     Sistema-->>Interfaz: 7. Envia datos
     Interfaz-->>Usuario: 8. Muestra informacion
 ```
-
-Nota: el docente puede pedir tambien la version dibujada en una
-herramienta como draw.io o StarUML; este archivo es el respaldo en el
-repositorio.

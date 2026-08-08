@@ -82,7 +82,3 @@ classDiagram
     Persona <|-- Estudiante
     Estudiante "0..*" -- "0..*" Curso : se inscribe en
 ```
-
-Nota: el docente puede pedir tambien la version dibujada en una
-herramienta como draw.io o StarUML; este archivo es el respaldo en el
-repositorio.
